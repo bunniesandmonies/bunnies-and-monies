@@ -1,7 +1,7 @@
 // ------------------------------------------------------------
 // FINISH SCENE: "You finished Book 1!"
 // A big party when the child has used all four money skills
-// (earn, save, spend, give; goals in src/config.js BOOK1_GOALS).
+// (earn, save, spend, share; goals in src/config.js BOOK1_GOALS).
 // It shows a Money Skills certificate with what they did, the
 // bunny family celebrating, and a KEEP PLAYING button. The game
 // carries on afterwards; nothing is reset.
@@ -93,7 +93,7 @@ class FinishScene extends Phaser.Scene {
       { icon: 'coin', word: 'Earn', note: plural(d.earned, 'coin', 'coins') },
       { icon: 'label-save', word: 'Save', note: plural(d.rewards.length, 'surprise', 'surprises') },
       { icon: 'label-spend', word: 'Spend', note: plural(d.treats.length, 'treat', 'treats') },
-      { icon: 'label-give', word: 'Give', note: plural(d.gifts, 'heart', 'hearts') }
+      { icon: 'label-give', word: 'Share', note: plural(d.gifts, 'heart', 'hearts') }
     ];
     skills.forEach((s, i) => {
       const x = L.grid ? c.x + (i % 2 ? 150 : -150) : c.x + (i - 1.5) * 165;

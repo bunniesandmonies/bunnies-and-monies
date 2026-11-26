@@ -38,15 +38,18 @@ const FONT = '"Trebuchet MS", "Arial Rounded MT Bold", Verdana, sans-serif';
 // 'liliana', 'mama' or 'dada' to show a different character.
 const MAIN_CHARACTER = 'connor';
 
-// The helper who looks after the Sharing Basket (Give jar)
+// The helper who looks after the Sharing Basket (Share jar)
 const FRIEND_CHARACTER = 'liliana';
 
-// Give jar: how many coins (pieces of food) fill one Sharing Basket
+// Share jar: how many coins (pieces of food) fill one Sharing Basket
 // before it is sent off to bunny families who need a little help
 const SHARING_BASKET_SIZE = 5;
 
 // The food each coin turns into in the Sharing Basket (pictures in src/art.js)
 const SHARING_FOODS = ['carrot', 'food-apple', 'food-bread'];
+
+// The names written on the three jars (above each lid)
+const JAR_NAMES = { save: 'Save', spend: 'Spend', give: 'Share' };
 
 // Save jar goals: how many coins to save, and the surprise that
 // unlocks. After the last one, the last reward repeats.

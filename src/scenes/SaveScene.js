@@ -23,7 +23,7 @@ class SaveScene extends Phaser.Scene {
 
     this.layout = tall
       ? { floorY: 1060, mystery: [360, 300], slots: { y: 450, perRow: 5, gap: 76 },
-          jar: [360, 720, 0.95], shelf: { y: 1160, left: 50, right: 670 } }
+          jar: [360, 775, 0.95], shelf: { y: 1160, left: 50, right: 670 } }
       : { floorY: 560, mystery: [820, 250], slots: { y: 400, perRow: 10, gap: 66 },
           jar: [300, 330, 0.95], shelf: { y: 650, left: 520, right: 1230 } };
 

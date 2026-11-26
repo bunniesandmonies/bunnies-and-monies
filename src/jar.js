@@ -38,6 +38,20 @@ class Jar {
     c.add(this.countText);
     this.label = scene.add.image(0, 186, 'label-' + type);
     c.add(this.label);
+
+    // The jar's name on a little sign above the lid (names in src/config.js JAR_NAMES).
+    // Left off the tiny jars on the village shelf, where it would be too small to read.
+    if (size >= 0.35 && JAR_NAMES[type]) {
+      const name = scene.add.text(0, -186, JAR_NAMES[type], {
+        fontFamily: FONT, fontSize: '44px', fontStyle: 'bold', color: COLOURS.woodText
+      }).setOrigin(0.5);
+      const pw = Math.max(150, name.width + 44), ph = 62;
+      const sign = scene.add.graphics();
+      sign.fillStyle(COLOURS.wood, 1).fillRoundedRect(-pw / 2, -186 - ph / 2 + 5, pw, ph, 31);
+      sign.fillStyle(0xFFF8EC, 1).fillRoundedRect(-pw / 2, -186 - ph / 2, pw, ph, 31);
+      sign.lineStyle(5, COLOURS.wood, 1).strokeRoundedRect(-pw / 2, -186 - ph / 2, pw, ph, 31);
+      c.add([sign, name]);
+    }
   }
 
   // Where coin number i sits inside the jar (3 per row, stacked up)

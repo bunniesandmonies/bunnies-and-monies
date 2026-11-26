@@ -38,9 +38,9 @@ It works on computers, tablets and phones. The screen arranges itself for wide s
 1. **BootScene**: shows a loading bar while pictures and sounds load.
 2. **TitleScene**: game name, the main bunny gently bouncing (tap him and he wiggles), falling coins and a big Play button.
 3. **VillageScene (Bunny Village)**: the child taps a job in the carrot garden to earn a carrot coin, and taps the savings jars, the shop or the giving corner to visit them.
-4. **JarsScene (Coin Jars)**: drag coins into the Save, Spend and Give jars.
+4. **JarsScene (Coin Jars)**: drag coins into the Save, Spend and Share jars.
 5. **ShopScene**: spend coins from the Spend jar on treats.
-6. **GiveScene**: help others: coins from the Give jar become food in the village Sharing Basket for bunnies who need a little help.
+6. **GiveScene**: help others: coins from the Share jar become food in the village Sharing Basket for bunnies who need a little help.
 7. **SaveScene**: see the Save goal and play with the surprises collected.
 8. **TutorialScene (How to Play)**: a 6-step illustrated guide to the whole game.
 9. **FinishScene (You finished Book 1!)**: the party and Money Skills certificate when all four money skills are done.
@@ -55,7 +55,7 @@ Three places can be tapped (each one glows and bounces now and then as a hint):
 
 | Place | What it is | Opens |
 |---|---|---|
-| Savings jars | Three big jars (Save, Spend, Give) on a shelf, showing your real coins | The coin jars screen |
+| Savings jars | Three big jars (Save, Spend, Share) on a shelf, showing your real coins | The coin jars screen |
 | Shop | Wooden shop with a striped awning, Mama beside it | The shop |
 | Giving corner | A flowery arch with a big heart, the Sharing Basket and Liliana | Helping others (Sharing Basket) |
 
@@ -73,7 +73,7 @@ A big **HOW TO PLAY** button with a question mark sits on the title screen, and 
 2. Earn Carrot Coins
 3. Save Your Coins
 4. Spend Your Coins
-5. Give to Others
+5. Help Others (Share)
 6. Complete Your Adventure, ending with **LET'S PLAY!**, which goes to the village
 
 Each step has a big moving picture made from the game's own characters (for example, a hand dragging coins into the Save jar until a surprise pops out), a short sentence, a spoken line, **BACK** and **NEXT** buttons, dots and "Step 2 of 6" to show progress, and **✕** to leave. The arrow keys also work on computers. To change the words, edit `TUTORIAL_STEPS` at the top of `src/scenes/TutorialScene.js` and the `tut1` to `tut6` lines in `src/voice.js`, then remake the recordings.
@@ -89,7 +89,7 @@ Book 1 is finished when the child has used all **four money skills**:
 | Earn | earns 10 coins doing jobs in the village |
 | Save | fills the Save jar and unlocks a surprise |
 | Spend | buys a treat in the shop |
-| Give | gives a coin to the Sharing Basket to help others |
+| Share | gives a coin to the Sharing Basket to help others |
 
 - Four small badges under the coin counter in the village show progress. Each one lights up with a green tick when that skill is done. Tapping them while unfinished makes the voice say what is still to do, and the unfinished badges wiggle.
 - When the last skill is done (from any screen), the game moves to **"You finished Book 1!"**: confetti, the bunnies cheering, a **Money Skills Certificate** showing what the child did, and a big **KEEP PLAYING** button back to the village.
@@ -110,13 +110,13 @@ So children always know how to move on, the game shows **one** clear next step a
 | Village, 3 or more coins | The jars button: "Tap the jars to put your coins away!" |
 | Village, coins waiting in jars | The jars button: "Tap the jars to visit the shop or the Sharing Basket!" |
 | Jars, coins in the tray | A see-through coin and hand show how to drag a coin into a jar |
-| Jars, all coins sorted | The one jar to open next (Spend first, then Give, then Save): "Tap the Spend jar to visit the shop!" |
+| Jars, all coins sorted | The one jar to open next (Spend first, then Share, then Save): "Tap the Spend jar to visit the shop!" |
 | Jars, no coins anywhere | The village button: "Let's earn more coins in the village!" |
 | Shop | A treat the child can afford, or, when the Spend jar is empty, the back arrow |
-| Sharing Basket | The basket, or, when the Give jar is empty, the back arrow |
+| Sharing Basket | The basket, or, when the Share jar is empty, the back arrow |
 | Save | The toys to play with, then the back arrow: "Earn more coins and put them in the Save jar to get your surprise!" |
 
-In the village, the next **Book 1 badge** still to do (Earn, Save, Spend or Give) glows gently, so children can see what's left. The guide hand is `UI.guide()` and `UI.guideTo()` in `src/ui.js`; each screen decides its next step in `showNextStep()` (or `giveHint()` on the jars screen).
+In the village, the next **Book 1 badge** still to do (Earn, Save, Spend or Share) glows gently, so children can see what's left. The guide hand is `UI.guide()` and `UI.guideTo()` in `src/ui.js`; each screen decides its next step in `showNextStep()` (or `giveHint()` on the jars screen).
 
 ## How the jobs work
 
@@ -156,9 +156,9 @@ Every screen shows a one-sentence tip about its money lesson in a **brown "For g
 |---|---|
 | Title | Bunnies & Monies builds early money habits through play: earning, saving, spending and giving. |
 | Village | Earning: money comes from doing work and helping, so talk about the jobs your family does to earn money. |
-| Coin jars | Every coin can have a job: sorting into Save, Spend and Give jars shows that we choose what our money is for. |
+| Coin jars | Every coin can have a job: sorting into Save, Spend and Share jars shows that we choose what our money is for. |
 | Shop | Spending: things cost money, and when we don't have enough yet, we can wait and save up instead. |
-| Give | Giving: sharing some of what we have helps others and feels good too. |
+| Share | Sharing: some of our money can help people who need it, like giving food to a food bank. Ask your child who they would like to help. |
 | Save | Saving: putting a little aside each time adds up to something special later. |
 
 On the title screen, the bar also shows the privacy note.
@@ -185,7 +185,7 @@ Coins earned in the village wait in a tray. The child **drags** each coin into a
 |---|---|---|---|
 | Save | Red | Piggy bank | See the goal and the surprises collected |
 | Spend | Purple | Shopping bag | Go to the shop |
-| Give | Yellow | Heart | Help others (Sharing Basket) |
+| Share | Yellow | Heart | Help others (Sharing Basket) |
 
 - Coins stack up inside the glass, and the number on the lid shows how many.
 - **A coin dropped anywhere else just floats back.** There's no "wrong" sound.
@@ -196,7 +196,7 @@ Coins earned in the village wait in a tray. The child **drags** each coin into a
 
 **Spend:** Mama's shop has a carrot (1 coin), cupcake (2), lollipop (2) and balloon (3). Prices are shown as coin pictures, which look faded when there aren't enough coins. Tapping a treat the child can afford sends the coins to Mama, and Connor enjoys it with his own little reaction: he munches the carrot (crunch, crunch!), nibbles the cupcake with flying sprinkles, licks the lollipop with sparkles, or floats up with the balloon and bounces back down. Then Mama waves and says "Thank you for shopping!" Eaten treats are gone (yum!); the lollipop and balloon go into Connor's basket. To add a reaction for a new treat, see `enjoy()` in `src/scenes/ShopScene.js` (other treats get a happy hop). If there aren't enough coins, the treat just wiggles and the voice says "You can save up for it!" Nothing is lost.
 
-**Give (helping others):** the village **Sharing Basket** collects food for bunny families who need a little help. Liliana is the cheerful helper who looks after it. Tap a coin, drag it to the basket, or just tap the basket: the coin flies to Liliana, who catches it as food (a carrot, an apple or a loaf of bread) with a happy reaction (a sniff, a wiggle or a twirl) and tosses it into the basket while Connor jumps for joy. Hearts float up, and a new heart joins the kindness row at the top: one heart for every coin ever given. When the basket is full (5 coins), everyone cheers, it is sent off to the bunny families who need it, a fresh empty basket arrives, and a **thank-you card** from the bunny families flutters in ("Your kindness made them smile") before joining the kindness hearts.
+**Share (helping others):** the village **Sharing Basket** collects food for bunny families who need a little help. Liliana is the cheerful helper who looks after it. Tap a coin, drag it to the basket, or just tap the basket: the coin flies to Liliana, who catches it as food (a carrot, an apple or a loaf of bread) with a happy reaction (a sniff, a wiggle or a twirl) and tosses it into the basket while Connor jumps for joy. Hearts float up, and a new heart joins the kindness row at the top: one heart for every coin ever given. When the basket is full (5 coins), everyone cheers, it is sent off to the bunny families who need it, a fresh empty basket arrives, and a **thank-you card** from the bunny families flutters in ("Your kindness made them smile") before joining the kindness hearts.
 
 We use the gentle words "bunnies who need a little help" rather than "the poor", and nobody in the game is shown as sad or in need. That keeps it kind and positive for young children, and grown-ups can talk about real food banks using the parent tip.
 
@@ -235,11 +235,11 @@ Credit: voice made with Kokoro-82M by hexgrad (Apache 2.0 licence, free for comm
    | `voice-connor.mp3` | Hi! I'm Connor! Helping out earns carrot coins! |
    | `voice-hooray.mp3` | Hooray! Look at all your carrot coins! |
    | `voice-goJars.mp3` | Tap the jars to put your coins away! |
-   | `voice-jarsIntro.mp3` | Drag your coins into the jars! Save for a surprise, spend at the shop, or give to help others. |
+   | `voice-jarsIntro.mp3` | Drag your coins into the jars! Save for a surprise, spend at the shop, or share to help others. |
    | `voice-jarsHint.mp3` | Drag a coin into a jar! |
    | `voice-intoSave.mp3` | Into the Save jar! Saving for a surprise. |
    | `voice-intoSpend.mp3` | Into the Spend jar! Ready for the shop. |
-   | `voice-intoGive.mp3` | Into the Give jar! Ready to help others. |
+   | `voice-intoGive.mp3` | Into the Share jar! Ready to help others. |
    | `voice-tapJar.mp3` | Tap a jar to use your coins! |
    | `voice-noCoins.mp3` | Let's earn more coins in the village! |
    | `voice-goalReached.mp3` | You did it! You saved enough for a surprise! |
@@ -247,7 +247,7 @@ Credit: voice made with Kokoro-82M by hexgrad (Apache 2.0 licence, free for comm
    | `voice-bought.mp3` | Great choice! Enjoy your treat! |
    | `voice-needMore.mp3` | That one needs a few more Spend coins. You can save up for it! |
    | `voice-giveIntro.mp3` | This is the Sharing Basket! Tap a coin to turn it into food for bunnies who need a little help. |
-   | `voice-giveEmpty.mp3` | Put coins in the Give jar to help bunnies who need it. |
+   | `voice-giveEmpty.mp3` | Put coins in the Share jar to help bunnies who need it. |
    | `voice-thanks.mp3` | Thank you, Connor! This food will help a bunny family. |
    | `voice-thanks2.mp3` | Yum! Sharing food helps bunnies who need it. |
    | `voice-basketFull.mp3` | The basket is full! Off it goes to bunny families who need a little help. Hooray! |
@@ -255,7 +255,7 @@ Credit: voice made with Kokoro-82M by hexgrad (Apache 2.0 licence, free for comm
    | `voice-allJobsDone.mp3` | Great work! All the jobs are done! Let's put your coins in the jars! |
    | `voice-visitJars.mp3` | Tap the jars to visit the shop or the Sharing Basket! |
    | `voice-tapSpendJar.mp3` | Tap the Spend jar to visit the shop! |
-   | `voice-tapGiveJar.mp3` | Tap the Give jar to fill the Sharing Basket! |
+   | `voice-tapGiveJar.mp3` | Tap the Share jar to fill the Sharing Basket! |
    | `voice-tapSaveJar.mp3` | Tap the Save jar to see your savings! |
    | `voice-saveMore.mp3` | Earn more coins and put them in the Save jar to get your surprise! |
    | `voice-yumCarrot.mp3` | Crunch, crunch! What a yummy carrot! |
@@ -278,7 +278,7 @@ Tip: keep sound files short and small. MP3 works on every device.
 |---|---|
 | `connor` | Connor: glasses and satchel (the star, and the shopper) |
 | `harvey` | Harvey: red overalls |
-| `liliana` | Liliana: pink bow and apron (the Sharing Basket helper in the Give screen) |
+| `liliana` | Liliana: pink bow and apron (the Sharing Basket helper in the Share screen) |
 | `mama` | Mama Bunny (runs the shop) |
 | `dada` | Dada Bunny: builder's hat |
 

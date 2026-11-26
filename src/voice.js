@@ -33,15 +33,15 @@ const VOICE_LINES = {
   askGrownUp: 'This part is for grown-ups. Please ask a grown-up to help!',      // voice-askGrownUp
 
   // Coin jars
-  jarsIntro: 'Drag your coins into the jars! Save for a surprise, spend at the shop, or give to help others.', // voice-jarsIntro
+  jarsIntro: 'Drag your coins into the jars! Save for a surprise, spend at the shop, or share to help others.', // voice-jarsIntro
   jarsHint: 'Drag a coin into a jar!',                                            // voice-jarsHint
   intoSave: 'Into the Save jar! Saving for a surprise.',                          // voice-intoSave
   intoSpend: 'Into the Spend jar! Ready for the shop.',                           // voice-intoSpend
-  intoGive: 'Into the Give jar! Ready to help others.',                           // voice-intoGive
+  intoGive: 'Into the Share jar! Ready to help others.',                          // voice-intoGive
   tapJar: 'Tap a jar to use your coins!',                                         // voice-tapJar
   noCoins: "Let's earn more coins in the village!",                               // voice-noCoins
   tapSpendJar: 'Tap the Spend jar to visit the shop!',                            // voice-tapSpendJar
-  tapGiveJar: 'Tap the Give jar to fill the Sharing Basket!',                     // voice-tapGiveJar
+  tapGiveJar: 'Tap the Share jar to fill the Sharing Basket!',                    // voice-tapGiveJar
   tapSaveJar: 'Tap the Save jar to see your savings!',                            // voice-tapSaveJar
   goalReached: 'You did it! You saved enough for a surprise!',                    // voice-goalReached
 
@@ -55,24 +55,24 @@ const VOICE_LINES = {
   balloonFun: 'Look at me! I am floating up, up and away!',                      // voice-balloonFun
   thanksShopping: 'Thank you for shopping!',                                      // voice-thanksShopping
 
-  // Helping others (Give jar): the Sharing Basket. Liliana is the helper.
+  // Helping others (the Share jar, called 'give' inside the code): the Sharing Basket. Liliana is the helper.
   giveIntro: 'This is the Sharing Basket! Tap a coin to turn it into food for bunnies who need a little help.', // voice-giveIntro
-  giveEmpty: 'Put coins in the Give jar to help bunnies who need it.',             // voice-giveEmpty
+  giveEmpty: 'Put coins in the Share jar to help bunnies who need it.',            // voice-giveEmpty
   thanks: 'Thank you, Connor! This food will help a bunny family.',              // voice-thanks
   thanks2: 'Yum! Sharing food helps bunnies who need it.',                       // voice-thanks2
   thankCard: 'A thank-you card from the bunny families! Your kindness made them smile.', // voice-thankCard
   basketFull: 'The basket is full! Off it goes to bunny families who need a little help. Hooray!', // voice-basketFull
 
   // How to play (tutorial), one line per step: src/scenes/TutorialScene.js
-  tut1: "Welcome to Bunny Village! Let's learn to earn, save, spend and give carrot coins!",          // voice-tut1
+  tut1: "Welcome to Bunny Village! Let's learn to earn, save, spend and share carrot coins!",          // voice-tut1
   tut2: 'Help with little jobs, like watering carrots. Every job earns a carrot coin!',             // voice-tut2
   tut3: 'Drag coins into the Save jar. Fill it up to get a surprise!',                              // voice-tut3
   tut4: 'Visit the shop. Use your Spend coins to buy a yummy treat!',                               // voice-tut4
-  tut5: 'Give coins to fill the Sharing Basket with food for bunnies who need a little help!',     // voice-tut5
-  tut6: "Hooray! Earn, save, spend wisely and give. You're ready to play!",                         // voice-tut6
+  tut5: 'Share coins to fill the Sharing Basket with food for bunnies who need a little help!',     // voice-tut5
+  tut6: "Hooray! Earn, save, spend wisely and share. You're ready to play!",                         // voice-tut6
 
   // Finishing Book 1 (src/scenes/FinishScene.js) and the badges in the village
-  book1Done: 'Hooray! You finished Book One, The Carrot Coin Mystery! You can earn, save, spend and give. Well done!', // voice-book1Done
+  book1Done: 'Hooray! You finished Book One, The Carrot Coin Mystery! You can earn, save, spend and share. Well done!', // voice-book1Done
   book1Progress: 'Earn coins, save for a surprise, buy a treat and help others to finish the book!',             // voice-book1Progress
   certificate: 'Look at everything you did! You can keep playing in Bunny Village.',                                  // voice-certificate
 

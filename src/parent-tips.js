@@ -11,14 +11,14 @@
 // ------------------------------------------------------------
 
 const PARENT_TIPS = {
-  title: 'Bunnies & Monies builds early money habits through play: earning, saving, spending and giving.',
+  title: 'Bunnies & Monies builds early money habits through play: earning, saving, spending and sharing.',
   village: 'Earning: money comes from doing work and helping, so talk about the jobs your family does to earn money.',
-  jars: 'Every coin can have a job: sorting into Save, Spend and Give jars shows that we choose what our money is for.',
+  jars: 'Every coin can have a job: sorting into Save, Spend and Share jars shows that we choose what our money is for.',
   shop: 'Spending: things cost money, and when we don\'t have enough yet, we can wait and save up instead.',
-  give: 'Giving: some of our money can help people who need it, like giving food to a food bank. Ask your child who they would like to help.',
+  give: 'Sharing: some of our money can help people who need it, like giving food to a food bank. Ask your child who they would like to help.',
   save: 'Saving: putting a little aside each time adds up to something special later.',
   finish: 'Book 1 complete! Celebrate together, then talk about something real your child could save up for.',
-  tutorial: 'How to play: go through the steps together, and ask your child what they would save, spend or give.'
+  tutorial: 'How to play: go through the steps together, and ask your child what they would save, spend or share.'
 };
 
 // Shown on the title screen (tip bar and grown-ups card)

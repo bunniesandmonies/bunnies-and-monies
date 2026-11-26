@@ -17,7 +17,7 @@ Bunnies & Monies is made for children aged 0 to 9. It's built so that it is safe
 
 To remember a child's progress, the game saves a small note **in the web browser on that device only**. It contains:
 
-- how many coins are in the tray and in each jar (Save, Spend, Give)
+- how many coins are in the tray and in each jar (Save, Spend, Share)
 - how many coins have been earned in total
 - which surprises have been unlocked and which treats bought
 - how many coins have been shared

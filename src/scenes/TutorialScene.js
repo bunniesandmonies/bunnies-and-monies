@@ -12,12 +12,12 @@
 // ------------------------------------------------------------
 
 const TUTORIAL_STEPS = [
-  { title: 'Welcome to Bunny Village!', text: "Let's learn to earn, save, spend and give carrot coins!", voice: 'tut1', picture: 'welcome' },
+  { title: 'Welcome to Bunny Village!', text: "Let's learn to earn, save, spend and share carrot coins!", voice: 'tut1', picture: 'welcome' },
   { title: 'Earn Carrot Coins', text: 'Help with little jobs, like watering carrots. Every job earns a carrot coin!', voice: 'tut2', picture: 'earn' },
   { title: 'Save Your Coins', text: 'Drag coins into the Save jar. Fill it up to get a surprise!', voice: 'tut3', picture: 'save' },
   { title: 'Spend Your Coins', text: 'Visit the shop. Use your Spend coins to buy a yummy treat!', voice: 'tut4', picture: 'spend' },
-  { title: 'Help Others', text: 'Give coins to fill the Sharing Basket with food for bunnies who need a little help!', voice: 'tut5', picture: 'give' },
-  { title: 'Complete Your Adventure!', text: "Hooray! Earn, save, spend wisely and give. You're ready to play!", voice: 'tut6', picture: 'done' }
+  { title: 'Help Others', text: 'Share coins to fill the Sharing Basket with food for bunnies who need a little help!', voice: 'tut5', picture: 'give' },
+  { title: 'Complete Your Adventure!', text: "Hooray! Earn, save, spend wisely and share. You're ready to play!", voice: 'tut6', picture: 'done' }
 ];
 
 class TutorialScene extends Phaser.Scene {
@@ -360,7 +360,7 @@ class TutorialScene extends Phaser.Scene {
     });
   }
 
-  // 5. Give: coins from the Give jar turn into food in the Sharing Basket,
+  // 5. Share: coins from the Share jar turn into food in the Sharing Basket,
   //    for bunnies who need a little help. Liliana, the helper, hops for joy.
   picture_give() {
     const [jx, jy] = this.P(-280, -25);
